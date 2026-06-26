@@ -1,0 +1,16 @@
+Tweet,Sentiment
+I love this phone,Positive
+This product is amazing,Positive
+I am very happy today,Positive
+The service was excellent,Positive
+Fantastic experience,Positive
+I hate this movie,Negative
+This is the worst product,Negative
+Very bad experience,Negative
+I am disappointed,Negative
+The food was terrible,Negative
+It is okay,Neutral
+Nothing special,Neutral
+Average performance,Neutral
+The weather is normal,Neutral
+It works fine,Neutral
